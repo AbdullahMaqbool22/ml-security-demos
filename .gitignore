@@ -1,0 +1,14 @@
+# datasets + trained artifacts (never commit these)
+data/
+*.pth
+*.pt
+*.safetensors
+*.npz
+*.pkl
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
